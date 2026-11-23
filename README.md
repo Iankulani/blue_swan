@@ -201,3 +201,4 @@ python blue_swan.py
 
 # Star History
 
+![Star History](https://shieldcn.dev/chart/github/stars/Iankulani/blue_swan.svg?theme=violet)
