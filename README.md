@@ -1,6 +1,5 @@
 # blue_swan
 
-
 <div align="center">
  
 <img width="360" height="360" alt="swanx" src="https://github.com/user-attachments/assets/514d9970-bb0d-4b9a-a8df-62b0dfe517f3" />
