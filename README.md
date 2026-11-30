@@ -191,8 +191,7 @@ Blue Swan focuses on helping defenders detect, investigate, and respond to cyber
 git clone https://github.com/Iankulani/blue_swan.git
 cd blue_swan
 ```
-
- # How to run
+# How to run
  ```bash
 python blue_swan.py
 ```
